@@ -1,6 +1,6 @@
 # Bash Automation Labs
 
-Bash scripts for Linux administration and automation. Each folder is one lab, with the script and a short README.
+Bash scripts for Linux administration and automation.
 
 ## Run a script
 
